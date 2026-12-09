@@ -1,0 +1,5 @@
+reference,account,kind,amount
+DEMO-T001,DEMO-001,Deposit,200
+DEMO-T002,DEMO-001,Withdrawal,50
+DEMO-T003,DEMO-001,Withdrawal,100
+DEMO-T004,DEMO-002,Deposit,100
